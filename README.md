@@ -1,12 +1,4 @@
-[README.md](https://github.com/user-attachments/files/35548619/README.md)
-# oficina-backlog-GustavoMaiolini# Backlog — Sistema da Oficina Mecânica Torque Certo
 
-Projeto da avaliação **Projeto_Real** (Gestão Ágil de Projetos de Software, Fatec Araras).
-Backlog de um sistema web para uma oficina mecânica: **6 épicos, 28 estórias, 84 pontos**.
-
-- Roteiro de estudo completo: [`sistema_oficina_mecanica.pdf`](sistema_oficina_mecanica.pdf)
-- Texto completo de cada épico e estória (critérios de aceite e tarefas): seções 3 e 4 do PDF
-- Project (quadro): **[COLE AQUI O LINK DO SEU GITHUB PROJECT]**
 
 ## Sprint 1 (20 pontos)
 
