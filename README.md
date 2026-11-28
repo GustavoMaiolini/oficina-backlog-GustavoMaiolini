@@ -52,6 +52,3 @@ Meta: a atendente cadastra o cliente e o veículo, abre a ordem de serviço e mo
 | E6-03 | Relatório de faturamento do mês | 3 | Média | — |
 | E6-04 | Relatório de serviços por mecânico | 2 | Baixa | — |
 
-## Uso de IA
-
-Usei IA (Claude) para gerar o roteiro e o backlog a partir do prompt do professor, e revisei as estórias com o INVEST.
