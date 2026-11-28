@@ -51,4 +51,6 @@ Meta: a atendente cadastra o cliente e o veículo, abre a ordem de serviço e mo
 | E6-02 | Lembrete de revisão por e-mail | 3 | Média | — |
 | E6-03 | Relatório de faturamento do mês | 3 | Média | — |
 | E6-04 | Relatório de serviços por mecânico | 2 | Baixa | — |
+[oficina-backlog-repo.zip](https://github.com/user-attachments/files/35549086/oficina-backlog-repo.zip)
+
 
